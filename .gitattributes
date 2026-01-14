@@ -1,1 +1,1 @@
-*.pdf filter=lfs diff=lfs merge=lfs -text
+Cosmological\ Simulations\ of\ Galaxies.pdf.pdf filter=lfs diff=lfs merge=lfs -text
